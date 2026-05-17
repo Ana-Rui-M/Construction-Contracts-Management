@@ -1,0 +1,43 @@
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Uploads
+uploads/
+ccm/uploads/
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Composer
+vendor/
+composer.lock
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Cache
+.cache/
+tmp/
+temp/
